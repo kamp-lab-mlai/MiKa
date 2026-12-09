@@ -1,0 +1,7 @@
+	corr	alg
+0	0.61	RECI
+1	0.61	IGCI
+2	0.56	SLOPPY
+3	0.44	MiKa
+4	0.22	CDS
+5	0.17	ANM
