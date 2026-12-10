@@ -4,6 +4,10 @@
 
 Official implementation of *Identifiable Neural Bivariate Causal Inference via Continuous BIC Optimization* by Osman Mian and Michael Kamp (**AAAI 2027**).
 
+[![Paper](https://img.shields.io/badge/Paper-AAAI%202027-blue)](./MiKa.pdf)
+
+**[Download the full paper (PDF), including the technical appendix.](./paper/MiKa_Networks_full.pdf)**
+
 Given observations of two continuous variables, MiKa discovers their causal direction by jointly learning a nonlinear regression function and its complexity.
 
 - **Adaptive neural regression:** automatically selects the width of the regression network.
@@ -62,5 +66,8 @@ If you use MiKa in your research, please cite our paper:
 
 The experimental suite covers synthetic cause–effect pairs, the SIM and QCCD benchmarks, the Tübingen cause–effect pairs, and the DREAM4, Sachs, and Reged datasets. It also includes block-size, model-order search, restart, and confidence analyses.
 
-Use the corresponding experiment scripts and their configurations. The baseline wrappers are in `methods.py`. Dataset preparation and complete hyperparameter settings are described in the paper's supplementary material. The reported experiments use a single NVIDIA A100 GPU.
+Use the corresponding experiment scripts and their configurations. The baseline wrappers are in `methods.py`. Dataset preparation, complete hyperparameter settings, and additional experimental results are provided in the appendix of the [full paper](./MiKa.pdf). The reported experiments use an NVIDIA A100 GPU.
 
+## Contact
+
+[Osman Mian](mailto:osman.mian@tu-dortmund.de) · [Michael Kamp](mailto:michael.kamp@tu-dortmund.de)
